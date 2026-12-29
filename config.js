@@ -31,14 +31,14 @@ window.CONFIG = {
   //         Ex.: 55 (Brasil) + 31 (DDD) + 985657116 -> "5531985657116"
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
-    numero: "5521988266713",
+    numero: "5588994897535",
     mensagem: "Olá! Confirmo minha presença no aniversário da Giovanna."
   },
 
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
-  mapa: "https://maps.app.goo.gl/gNa9yKXhEYidd12w9",
+  mapa: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5",
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
@@ -118,7 +118,7 @@ window.CONFIG = {
   contagem: {
     dataEvento: "2026-08-29T18:30:00",
     textoFinal: "A festa começou!",
-    corNumero: "#ffffff",
+    cornumero: "5588994897535",
     corLegenda: "#ffffff",
     posicao: { left:22.5175531649361, top:51.45224389795505, width:56.19169641074281, height:6.218642289127358 }
   },
